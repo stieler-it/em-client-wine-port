@@ -6,6 +6,13 @@ runs under [CrossOver](https://www.codeweavers.com/crossover)/Wine on Linux — 
 port, no source changes to eM Client itself, just targeted binary patches for the specific things
 Wine gets wrong.
 
+> [!WARNING]
+> **Use at your own risk.** These patches modify eM Client's own binaries. Doing so may violate
+> eM Client's license terms and **could lead to your license being terminated** by the vendor.
+> A support request asking eM Client whether this kind of patching is acceptable is currently
+> pending — until there's an answer, assume it is not sanctioned. This project is not affiliated
+> with or endorsed by eM Client.
+
 ## Quick start
 
 Already have eM Client installed in a CrossOver bottle? Patch it:
